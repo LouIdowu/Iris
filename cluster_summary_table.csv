@@ -1,0 +1,5 @@
+metric,value
+total rows,150.0
+features used,4.0
+chosen k,3.0
+silhouette score,0.459
